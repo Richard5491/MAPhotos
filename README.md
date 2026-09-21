@@ -1,7 +1,8 @@
 MAPHOTO<br>
-Refridge: 22.062 C<br>
-Freezer: 21.812 C<br>
-HotWater: 21.625 C<br>
-Battery voltage is: 3.941 Volts<br>
+![](MAImage.jpg)
+HotWater: 13 C<br>
+Freezer: 1.687 C<br>
+Refridge: 3.062 C<br>
+Battery voltage is: 10.33 Volts<br>
 Temperature and Battery readings completed on<br>
-Date: Sat 19 Sep 11:44:30 PDT 2026
+Date: Fri 25 Dec 12:22:55 PST 2026
